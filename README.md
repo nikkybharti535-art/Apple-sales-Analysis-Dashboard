@@ -1,4 +1,4 @@
-# 🍎 Apple Sales Analysis Dashboard
+# Apple Sales Analysis Dashboard
 
 ## 📌 Project Description
 This project presents an interactive Power BI dashboard analyzing Apple product sales. It focuses on pricing, customer ratings, reviews, and discount patterns to uncover meaningful business insights.
